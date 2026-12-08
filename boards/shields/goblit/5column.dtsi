@@ -6,50 +6,56 @@
 		transform = <&default_transform>;
         display-name = "5 Column";
 
+		// Layout starts at x=19, y=56 on purpose: DYA Studio v2026.09.20 offsets keys
+		// (but not rotation pivots) by (18.5 - minX, 55.6 - minY) units. Starting
+		// here makes that offset ~0, so the thumb keys render correctly in both
+		// the released and the fixed (post Oct 2026) DYA Studio, and in ZMK Studio.
+		// Rotated keys use their own centre as the pivot (rx = x+50, ry = y+50).
+
 		keys  //                     w   h    x    y     rot    rx    ry
-            = <&key_physical_attrs 100 100  200   30       0     0     0>
-            , <&key_physical_attrs 100 100  300   10       0     0     0>
-            , <&key_physical_attrs 100 100  400    0       0     0     0>
-            , <&key_physical_attrs 100 100  500   10       0     0     0>
-            , <&key_physical_attrs 100 100  600   20       0     0     0>
-            , <&key_physical_attrs 100 100 1100   20       0     0     0>
-            , <&key_physical_attrs 100 100 1200   10       0     0     0>
-            , <&key_physical_attrs 100 100 1300    0       0     0     0>
-            , <&key_physical_attrs 100 100 1400   10       0     0     0>
-            , <&key_physical_attrs 100 100 1500   30       0     0     0>
+            = <&key_physical_attrs 100 100   19   86       0     0     0>
+            , <&key_physical_attrs 100 100  119   66       0     0     0>
+            , <&key_physical_attrs 100 100  219   56       0     0     0>
+            , <&key_physical_attrs 100 100  319   66       0     0     0>
+            , <&key_physical_attrs 100 100  419   76       0     0     0>
+            , <&key_physical_attrs 100 100  919   76       0     0     0>
+            , <&key_physical_attrs 100 100 1019   66       0     0     0>
+            , <&key_physical_attrs 100 100 1119   56       0     0     0>
+            , <&key_physical_attrs 100 100 1219   66       0     0     0>
+            , <&key_physical_attrs 100 100 1319   86       0     0     0>
 			
-            , <&key_physical_attrs 100 100  200  130       0     0     0>
-            , <&key_physical_attrs 100 100  300  110       0     0     0>
-            , <&key_physical_attrs 100 100  400  100       0     0     0>
-            , <&key_physical_attrs 100 100  500  110       0     0     0>
-            , <&key_physical_attrs 100 100  600  120       0     0     0>
-            , <&key_physical_attrs 100 100 1100  120       0     0     0>
-            , <&key_physical_attrs 100 100 1200  110       0     0     0>
-            , <&key_physical_attrs 100 100 1300  100       0     0     0>
-            , <&key_physical_attrs 100 100 1400  110       0     0     0>
-            , <&key_physical_attrs 100 100 1500  130       0     0     0>
+            , <&key_physical_attrs 100 100   19  186       0     0     0>
+            , <&key_physical_attrs 100 100  119  166       0     0     0>
+            , <&key_physical_attrs 100 100  219  156       0     0     0>
+            , <&key_physical_attrs 100 100  319  166       0     0     0>
+            , <&key_physical_attrs 100 100  419  176       0     0     0>
+            , <&key_physical_attrs 100 100  919  176       0     0     0>
+            , <&key_physical_attrs 100 100 1019  166       0     0     0>
+            , <&key_physical_attrs 100 100 1119  156       0     0     0>
+            , <&key_physical_attrs 100 100 1219  166       0     0     0>
+            , <&key_physical_attrs 100 100 1319  186       0     0     0>
 			
-            , <&key_physical_attrs 100 100  200  230       0     0     0>
-            , <&key_physical_attrs 100 100  300  210       0     0     0>
-            , <&key_physical_attrs 100 100  400  200       0     0     0>
-            , <&key_physical_attrs 100 100  500  210       0     0     0>
-            , <&key_physical_attrs 100 100  600  220       0     0     0>
+            , <&key_physical_attrs 100 100   19  286       0     0     0>
+            , <&key_physical_attrs 100 100  119  266       0     0     0>
+            , <&key_physical_attrs 100 100  219  256       0     0     0>
+            , <&key_physical_attrs 100 100  319  266       0     0     0>
+            , <&key_physical_attrs 100 100  419  276       0     0     0>
 			
-			, <&key_physical_attrs 100 100  720  240       0     0     0>
-            , <&key_physical_attrs 100 100  980  240       0     0     0>
+			, <&key_physical_attrs 100 100  539  296       0     0     0>
+            , <&key_physical_attrs 100 100  799  296       0     0     0>
 			
-            , <&key_physical_attrs 100 100 1100  220       0     0     0>
-            , <&key_physical_attrs 100 100 1200  210       0     0     0>
-            , <&key_physical_attrs 100 100 1300  200       0     0     0>
-            , <&key_physical_attrs 100 100 1400  210       0     0     0>
-            , <&key_physical_attrs 100 100 1500  230       0     0     0>			
+            , <&key_physical_attrs 100 100  919  276       0     0     0>
+            , <&key_physical_attrs 100 100 1019  266       0     0     0>
+            , <&key_physical_attrs 100 100 1119  256       0     0     0>
+            , <&key_physical_attrs 100 100 1219  266       0     0     0>
+            , <&key_physical_attrs 100 100 1319  286       0     0     0>			
 			
-            , <&key_physical_attrs 100 100  480  320       0     0     0>
-            , <&key_physical_attrs 100 100  468  353    2300   600   800>
-            , <&key_physical_attrs 100 100  474  385    4500   600   800>
+            , <&key_physical_attrs 100 100  299  376       0     0     0>
+            , <&key_physical_attrs 100 100  404  401    2300   454   451>  // rotated around its own centre
+            , <&key_physical_attrs 100 100  499  451    4500   549   501>
 			
-            , <&key_physical_attrs 100 100 1225  385 (-4500)  1200   800>
-            , <&key_physical_attrs 100 100 1232  353 (-2300)  1200   800>
+            , <&key_physical_attrs 100 100  839  451 (-4500)   889   501>  // mirror of left thumbs around x = 719 (centre line)
+            , <&key_physical_attrs 100 100  934  401 (-2300)   984   451>
         ;
     };
 };

@@ -24,6 +24,9 @@
 #include <behaviors/runtime-input-processor.dtsi>
 #include <dt-bindings/zmk/runtime_input_processor.h>
 
+// DYA Studio: "Runtime Macro" behavior (&rmacro <slot>) for macros created in DYA Studio
+#include <behaviors/runtime_macro.dtsi>
+
 // Keep all behavior settings visible in ZMK Studio
 
 #define ZMK_BEHAVIORS_OMIT_KT
