@@ -12,7 +12,7 @@ endif
 if SHIELD_GOBLIT_DONGLE
 
 config ZMK_KEYBOARD_NAME
-	default "Goblit"
+	default "Goblit DYA"
 
 config ZMK_SPLIT_ROLE_CENTRAL
 	default y
